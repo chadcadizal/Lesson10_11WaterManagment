@@ -29,8 +29,6 @@
   *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
   html { scroll-behavior: smooth; }
   body { font-family: 'DM Sans', sans-serif; background: var(--bg); color: var(--text); line-height: 1.7; }
-
-  /* ─── NAV ─── */
   nav {
     position: fixed; top: 0; left: 0; right: 0; z-index: 100;
     background: rgba(247,250,249,0.92); backdrop-filter: blur(14px);
@@ -46,8 +44,6 @@
     transition: all 0.2s;
   }
   .nav-links a:hover, .nav-links a.active { background: var(--teal); color: #fff; }
-
-  /* ─── HERO ─── */
   #hero {
     min-height: 100vh;
     background: linear-gradient(135deg, #0a4a3a 0%, #0a7c6e 40%, #1a6fa8 100%);
@@ -76,15 +72,11 @@
   .hero-sub { color: rgba(255,255,255,0.8); font-size: 1.1rem; max-width: 560px; margin: 0 auto 2.5rem; }
   .hero-scroll { color: rgba(255,255,255,0.5); font-size: 0.85rem; animation: bounce 2s infinite; }
   @keyframes bounce { 0%,100%{transform:translateY(0)} 50%{transform:translateY(8px)} }
-
-  /* ─── SECTIONS ─── */
   section { padding: 5rem 1.5rem; }
   .section-inner { max-width: 1100px; margin: 0 auto; }
   .section-label { font-size: 0.78rem; font-weight: 700; letter-spacing: 0.18em; text-transform: uppercase; color: var(--teal); margin-bottom: 0.5rem; }
   .section-title { font-family: 'Playfair Display', serif; font-size: clamp(1.8rem, 4vw, 3rem); font-weight: 900; color: var(--text); line-height: 1.2; margin-bottom: 1.2rem; }
   .section-intro { color: var(--text-muted); font-size: 1.05rem; max-width: 700px; margin-bottom: 3rem; }
-
-  /* ─── INTRO CARDS ─── */
   #intro { background: var(--white); }
   .intro-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.8rem; }
   .intro-card {
@@ -97,8 +89,6 @@
   .intro-card p { color: var(--text-muted); font-size: 0.95rem; }
   .stat-row { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 1rem; }
   .stat-pill { background: var(--teal-pale); border-radius: 50px; padding: 0.3rem 0.9rem; font-size: 0.8rem; font-weight: 700; color: var(--teal); }
-
-  /* ─── 3Rs SECTION ─── */
   #threeRs { background: var(--bg); }
   .tabs { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 2.5rem; }
   .tab-btn {
@@ -139,8 +129,6 @@
   .threat-box h4 { color: var(--earth); font-weight: 700; margin-bottom: 0.8rem; }
   .threat-tags { display: flex; gap: 0.5rem; flex-wrap: wrap; }
   .threat-tag { background: #fff3dc; border-radius: 8px; padding: 0.3rem 0.9rem; font-size: 0.85rem; font-weight: 600; color: var(--earth); }
-
-  /* ─── CASE STUDY ─── */
   #casestudy { background: linear-gradient(135deg, #e8f8f5 0%, #d8eef7 100%); }
   .cs-card { background: var(--white); border-radius: var(--radius); overflow: hidden; box-shadow: var(--card-shadow); }
   .cs-hero { background: linear-gradient(120deg, var(--teal) 0%, var(--blue) 100%); padding: 2.5rem; color: #fff; }
@@ -161,8 +149,6 @@
   .strategy-card.s2 { background: var(--earth); }
   .strategy-card.s3 { background: var(--blue); }
   .strategy-card.s4 { background: var(--forest); }
-
-  /* ─── SDG ─── */
   #sdg { background: var(--white); }
   .sdg-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 2rem; }
   .sdg-card { border-radius: var(--radius); overflow: hidden; box-shadow: var(--card-shadow); }
@@ -177,8 +163,6 @@
   .sdg-targets { display: flex; flex-direction: column; gap: 0.6rem; }
   .sdg-target { display: flex; align-items: flex-start; gap: 0.7rem; background: var(--white); border-radius: 10px; padding: 0.8rem; font-size: 0.85rem; }
   .sdg-target-num { background: var(--teal-pale); color: var(--teal); border-radius: 6px; padding: 0.2rem 0.5rem; font-weight: 700; font-size: 0.78rem; flex-shrink: 0; }
-
-  /* ─── ACTIVITIES ─── */
   #activities { background: var(--bg); }
   .activity-tabs { display: flex; gap: 0.5rem; flex-wrap: wrap; margin-bottom: 2rem; }
   .act-tab-btn {
@@ -189,8 +173,6 @@
   .act-tab-btn.active, .act-tab-btn:hover { background: var(--teal); color: #fff; }
   .activity-panel { display: none; }
   .activity-panel.active { display: block; animation: fadeIn 0.3s ease; }
-
-  /* MCQ */
   .quiz-container { background: var(--white); border-radius: var(--radius); padding: 2rem; box-shadow: var(--card-shadow); }
   .question-block { margin-bottom: 2rem; padding-bottom: 2rem; border-bottom: 1.5px solid var(--teal-pale); }
   .question-block:last-of-type { border-bottom: none; }
@@ -214,8 +196,6 @@
   .quiz-score { background: var(--teal-pale); border-radius: 12px; padding: 1.2rem; text-align: center; margin-top: 1.5rem; font-weight: 700; font-size: 1.1rem; color: var(--teal); display: none; }
   .submit-quiz { background: var(--teal); color: #fff; border: none; border-radius: 50px; padding: 0.8rem 2.5rem; font-weight: 700; font-size: 1rem; cursor: pointer; transition: background 0.2s; margin-top: 1rem; }
   .submit-quiz:hover { background: #065a50; }
-
-  /* DRAG & DROP */
   .dd-container { background: var(--white); border-radius: var(--radius); padding: 2rem; box-shadow: var(--card-shadow); }
   .dd-instruction { color: var(--text-muted); margin-bottom: 1.5rem; font-size: 0.95rem; }
   .dd-items { display: flex; flex-wrap: wrap; gap: 0.7rem; margin-bottom: 1.5rem; min-height: 60px; background: var(--bg); border-radius: 12px; padding: 1rem; border: 2px dashed var(--teal-pale); }
@@ -249,8 +229,6 @@
   .dd-btn:hover { background: #065a50; }
   .dd-btn.reset { background: transparent; border: 2px solid var(--text-muted); color: var(--text-muted); }
   .dd-btn.reset:hover { background: var(--text-muted); color: #fff; }
-
-  /* SHORT ANSWER */
   .sa-container { background: var(--white); border-radius: var(--radius); padding: 2rem; box-shadow: var(--card-shadow); }
   .sa-question { margin-bottom: 2rem; }
   .sa-question h4 { font-weight: 700; font-size: 1rem; margin-bottom: 0.8rem; display: flex; gap: 0.5rem; align-items: flex-start; }
@@ -266,31 +244,24 @@
   .sa-hint { background: var(--teal-pale); border-radius: 10px; padding: 0.8rem 1.2rem; margin-top: 0.7rem; font-size: 0.85rem; color: var(--teal); display: none; }
   .sa-hint.show { display: block; }
   .word-count { font-size: 0.78rem; color: var(--text-muted); margin-top: 0.3rem; text-align: right; }
-
-  /* ─── KEY CONCEPTS ─── */
-  #concepts { background: linear-gradient(135deg, #0a4a3a 0%, #0a7c6e 60%, #1a6fa8 100%); padding: 4rem 1.5rem; isolation: isolate; position: relative; }
-  #concepts .section-title { color: #fff !important; }
-  #concepts .section-label { color: #7fffdc !important; }
-  #concepts .section-intro { color: rgba(255,255,255,0.85) !important; }
+  #concepts { background: linear-gradient(135deg, #0a4a3a 0%, #0a7c6e 60%, #1a6fa8 100%); padding: 4rem 1.5rem; }
+  #concepts .section-title { color: #fff; }
+  #concepts .section-label { color: var(--teal-light); }
+  #concepts .section-intro { color: rgba(255,255,255,0.75); }
   .concepts-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 1.2rem; }
   .concept-card {
-    background: rgba(255,255,255,0.15);
-    border: 1.5px solid rgba(255,255,255,0.3); border-radius: 14px; padding: 1.5rem;
+    background: rgba(255,255,255,0.1); backdrop-filter: blur(10px);
+    border: 1.5px solid rgba(255,255,255,0.18); border-radius: 14px; padding: 1.5rem;
     cursor: pointer; transition: all 0.2s;
-    position: relative; z-index: 1;
   }
-  .concept-card:hover { background: rgba(255,255,255,0.25); transform: translateY(-3px); }
-  .concept-card h4 { color: #7fffdc; font-weight: 700; font-size: 0.95rem; margin-bottom: 0.5rem; }
-  .concept-card p { color: rgba(255,255,255,0.9); font-size: 0.87rem; }
-  .concept-expand { color: rgba(255,255,255,0.6); font-size: 0.8rem; margin-top: 0.8rem; display: block; }
-  .concept-detail { color: rgba(255,255,255,0.85); font-size: 0.85rem; margin-top: 0.8rem; display: none; line-height: 1.65; border-top: 1px solid rgba(255,255,255,0.2); padding-top: 0.8rem; }
+  .concept-card:hover { background: rgba(255,255,255,0.2); transform: translateY(-3px); }
+  .concept-card h4 { color: var(--teal-light); font-weight: 700; font-size: 0.9rem; margin-bottom: 0.5rem; }
+  .concept-card p { color: rgba(255,255,255,0.8); font-size: 0.85rem; }
+  .concept-expand { color: rgba(255,255,255,0.5); font-size: 0.8rem; margin-top: 0.8rem; }
+  .concept-detail { color: rgba(255,255,255,0.75); font-size: 0.83rem; margin-top: 0.6rem; display: none; line-height: 1.6; }
   .concept-detail.show { display: block; animation: fadeIn 0.3s ease; }
-
-  /* ─── FOOTER ─── */
   footer { background: #0a2a22; color: rgba(255,255,255,0.6); text-align: center; padding: 2.5rem 1.5rem; font-size: 0.85rem; }
   footer strong { color: var(--teal-light); }
-
-  /* ─── RESPONSIVE ─── */
   @media (max-width: 640px) {
     nav { padding: 0.6rem 1rem; }
     .nav-links a { font-size: 0.72rem; padding: 0.25rem 0.6rem; }
@@ -302,7 +273,6 @@
 </head>
 <body>
 
-<!-- NAV -->
 <nav>
   <div class="nav-brand">💧 Watershed 3Rs</div>
   <div class="nav-links">
@@ -315,7 +285,6 @@
   </div>
 </nav>
 
-<!-- HERO -->
 <section id="hero">
   <div class="hero-sdg-badges">
     <span class="sdg-badge"><span class="sdg-dot" style="background:#009edb"></span>SDG 6 – Clean Water</span>
@@ -327,7 +296,6 @@
   <div class="hero-scroll">▼ Scroll to explore</div>
 </section>
 
-<!-- INTRO -->
 <section id="intro">
   <div class="section-inner">
     <div class="section-label">Why It Matters</div>
@@ -370,7 +338,6 @@
   </div>
 </section>
 
-<!-- 3Rs -->
 <section id="threeRs">
   <div class="section-inner">
     <div class="section-label">Core Framework</div>
@@ -382,7 +349,6 @@
       <button class="tab-btn restore" onclick="showTab('restore')">🌱 Restoration</button>
     </div>
 
-    <!-- RESISTANCE -->
     <div id="tab-resist" class="tab-content active">
       <div class="r-header resist">
         <div class="r-icon">🛡️</div>
@@ -394,26 +360,11 @@
       <div class="r-body resist">
         <h3 style="font-family:'Playfair Display',serif;margin-bottom:1.2rem;color:var(--earth)">Key Characteristics of a Resistant Watershed</h3>
         <div class="feature-grid">
-          <div class="feature-item">
-            <h4>🌳 Vegetation Cover</h4>
-            <p>Trees bind soil, reduce erosion, and buffer extreme weather. Native plant species are especially effective in stabilizing land and reducing runoff.</p>
-          </div>
-          <div class="feature-item">
-            <h4>🪱 Soil Health</h4>
-            <p>Healthy soil contains organic matter and microorganisms that enhance water retention. Mulching and contour farming improve soil quality.</p>
-          </div>
-          <div class="feature-item">
-            <h4>💧 Stable Hydrology</h4>
-            <p>Wetlands and riparian zones regulate water flow and filter pollutants. Groundwater recharge areas ensure continuous water supply.</p>
-          </div>
-          <div class="feature-item">
-            <h4>🏡 Sustainable Land Use</h4>
-            <p>Responsible planning prevents excessive deforestation and pollution. Zoning regulations protect water quality and biodiversity.</p>
-          </div>
-          <div class="feature-item">
-            <h4>🦋 Biodiversity</h4>
-            <p>Diverse plant and animal species strengthen a watershed's ability to withstand environmental stress and contribute to carbon sequestration.</p>
-          </div>
+          <div class="feature-item"><h4>🌳 Vegetation Cover</h4><p>Trees bind soil, reduce erosion, and buffer extreme weather. Native plant species are especially effective in stabilizing land and reducing runoff.</p></div>
+          <div class="feature-item"><h4>🪱 Soil Health</h4><p>Healthy soil contains organic matter and microorganisms that enhance water retention. Mulching and contour farming improve soil quality.</p></div>
+          <div class="feature-item"><h4>💧 Stable Hydrology</h4><p>Wetlands and riparian zones regulate water flow and filter pollutants. Groundwater recharge areas ensure continuous water supply.</p></div>
+          <div class="feature-item"><h4>🏡 Sustainable Land Use</h4><p>Responsible planning prevents excessive deforestation and pollution. Zoning regulations protect water quality and biodiversity.</p></div>
+          <div class="feature-item"><h4>🦋 Biodiversity</h4><p>Diverse plant and animal species strengthen a watershed's ability to withstand environmental stress and contribute to carbon sequestration.</p></div>
         </div>
         <div class="threat-box">
           <h4>⚠️ Major Threats to Watershed Resistance</h4>
@@ -439,7 +390,6 @@
       </div>
     </div>
 
-    <!-- RESILIENCE -->
     <div id="tab-resil" class="tab-content">
       <div class="r-header resil">
         <div class="r-icon">🔄</div>
@@ -451,30 +401,12 @@
       <div class="r-body resil-tab">
         <h3 style="font-family:'Playfair Display',serif;margin-bottom:1.2rem;color:var(--blue)">How Watershed Management Builds Resilience</h3>
         <div class="feature-grid">
-          <div class="feature-item">
-            <h4>🌦️ Climate Adaptation</h4>
-            <p>Rainwater harvesting, groundwater recharge, and efficient irrigation help communities adapt to changing precipitation and drought patterns.</p>
-          </div>
-          <div class="feature-item">
-            <h4>🌊 Flood Mitigation</h4>
-            <p>Proper land-use planning, wetland restoration, and retention ponds reduce flood risks from extreme weather events.</p>
-          </div>
-          <div class="feature-item">
-            <h4>⚡ Disaster Risk Reduction</h4>
-            <p>Reforestation, terracing, and early warning systems through water level monitoring reduce landslides and enable timely evacuations.</p>
-          </div>
-          <div class="feature-item">
-            <h4>🐸 Ecosystem Health</h4>
-            <p>Protecting biodiversity ensures ecosystem resilience. Managing pollution improves water quality for both humans and aquatic life.</p>
-          </div>
-          <div class="feature-item">
-            <h4>🤝 Community Engagement</h4>
-            <p>Participatory management and capacity-building programs empower communities to manage their watersheds, enhancing long-term resilience.</p>
-          </div>
-          <div class="feature-item">
-            <h4>🌾 Economic Sustainability</h4>
-            <p>Watershed management supports sustainable agriculture ensuring food security. Ecotourism from restored watersheds creates economic opportunities.</p>
-          </div>
+          <div class="feature-item"><h4>🌦️ Climate Adaptation</h4><p>Rainwater harvesting, groundwater recharge, and efficient irrigation help communities adapt to changing precipitation and drought patterns.</p></div>
+          <div class="feature-item"><h4>🌊 Flood Mitigation</h4><p>Proper land-use planning, wetland restoration, and retention ponds reduce flood risks from extreme weather events.</p></div>
+          <div class="feature-item"><h4>⚡ Disaster Risk Reduction</h4><p>Reforestation, terracing, and early warning systems through water level monitoring reduce landslides and enable timely evacuations.</p></div>
+          <div class="feature-item"><h4>🐸 Ecosystem Health</h4><p>Protecting biodiversity ensures ecosystem resilience. Managing pollution improves water quality for both humans and aquatic life.</p></div>
+          <div class="feature-item"><h4>🤝 Community Engagement</h4><p>Participatory management and capacity-building programs empower communities to manage their watersheds, enhancing long-term resilience.</p></div>
+          <div class="feature-item"><h4>🌾 Economic Sustainability</h4><p>Watershed management supports sustainable agriculture ensuring food security. Ecotourism from restored watersheds creates economic opportunities.</p></div>
         </div>
         <div style="background:var(--blue-pale);border-radius:12px;padding:1.5rem;margin-top:1rem">
           <h4 style="color:var(--blue);margin-bottom:0.7rem">📌 The 5 Dimensions of Water Security</h4>
@@ -489,7 +421,6 @@
       </div>
     </div>
 
-    <!-- RESTORATION -->
     <div id="tab-restore" class="tab-content">
       <div class="r-header restore">
         <div class="r-icon">🌱</div>
@@ -501,67 +432,23 @@
       <div class="r-body restore-tab">
         <h3 style="font-family:'Playfair Display',serif;margin-bottom:1.2rem;color:var(--forest)">Restoration Techniques</h3>
         <div class="feature-grid">
-          <div class="feature-item">
-            <h4>🌲 Reforestation & Afforestation</h4>
-            <p>Replanting native tree species in degraded or cleared areas to restore natural habitats and prevent soil erosion.</p>
-          </div>
-          <div class="feature-item">
-            <h4>🦆 Wetland Restoration</h4>
-            <p>Restoring degraded or drained wetlands to improve water quality, provide wildlife habitat, and mitigate flood risks.</p>
-          </div>
-          <div class="feature-item">
-            <h4>🏞️ Floodplain Restoration</h4>
-            <p>Restoring natural floodplains allows rivers to overflow and recharge groundwater, reducing flood risks and improving water quality.</p>
-          </div>
-          <div class="feature-item">
-            <h4>🚧 Dam Removal</h4>
-            <p>Removing obsolete dams to restore natural river flows, improve water quality, and recover aquatic habitats.</p>
-          </div>
-          <div class="feature-item">
-            <h4>🌿 Buffer Strip Planting</h4>
-            <p>Planting native vegetation along waterways to filter pollutants, stabilize soil, and improve wildlife habitat.</p>
-          </div>
+          <div class="feature-item"><h4>🌲 Reforestation & Afforestation</h4><p>Replanting native tree species in degraded or cleared areas to restore natural habitats and prevent soil erosion.</p></div>
+          <div class="feature-item"><h4>🦆 Wetland Restoration</h4><p>Restoring degraded or drained wetlands to improve water quality, provide wildlife habitat, and mitigate flood risks.</p></div>
+          <div class="feature-item"><h4>🏞️ Floodplain Restoration</h4><p>Restoring natural floodplains allows rivers to overflow and recharge groundwater, reducing flood risks and improving water quality.</p></div>
+          <div class="feature-item"><h4>🚧 Dam Removal</h4><p>Removing obsolete dams to restore natural river flows, improve water quality, and recover aquatic habitats.</p></div>
+          <div class="feature-item"><h4>🌿 Buffer Strip Planting</h4><p>Planting native vegetation along waterways to filter pollutants, stabilize soil, and improve wildlife habitat.</p></div>
         </div>
         <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:1rem;margin-top:1.5rem">
-          <div style="background:var(--forest-pale);border-radius:12px;padding:1.2rem">
-            <h4 style="color:var(--forest);font-size:0.88rem;margin-bottom:0.5rem">🌿 Ecological Benefits</h4>
-            <ul style="font-size:0.82rem;color:var(--text-muted);padding-left:1rem">
-              <li>Habitat restoration</li>
-              <li>Water quality improvement</li>
-              <li>Soil conservation</li>
-            </ul>
-          </div>
-          <div style="background:var(--teal-pale);border-radius:12px;padding:1.2rem">
-            <h4 style="color:var(--teal);font-size:0.88rem;margin-bottom:0.5rem">👨‍🌾 Human Benefits</h4>
-            <ul style="font-size:0.82rem;color:var(--text-muted);padding-left:1rem">
-              <li>Drinking water security</li>
-              <li>Food security</li>
-              <li>Recreation & tourism</li>
-            </ul>
-          </div>
-          <div style="background:var(--earth-pale);border-radius:12px;padding:1.2rem">
-            <h4 style="color:var(--earth);font-size:0.88rem;margin-bottom:0.5rem">💰 Economic Benefits</h4>
-            <ul style="font-size:0.82rem;color:var(--text-muted);padding-left:1rem">
-              <li>Job creation</li>
-              <li>Increased property values</li>
-              <li>Reduced costs</li>
-            </ul>
-          </div>
-          <div style="background:#e8e0f8;border-radius:12px;padding:1.2rem">
-            <h4 style="color:#5a3ea8;font-size:0.88rem;margin-bottom:0.5rem">🌍 Climate Resilience</h4>
-            <ul style="font-size:0.82rem;color:var(--text-muted);padding-left:1rem">
-              <li>Climate regulation</li>
-              <li>Adaptation & resilience</li>
-              <li>Carbon sequestration</li>
-            </ul>
-          </div>
+          <div style="background:var(--forest-pale);border-radius:12px;padding:1.2rem"><h4 style="color:var(--forest);font-size:0.88rem;margin-bottom:0.5rem">🌿 Ecological Benefits</h4><ul style="font-size:0.82rem;color:var(--text-muted);padding-left:1rem"><li>Habitat restoration</li><li>Water quality improvement</li><li>Soil conservation</li></ul></div>
+          <div style="background:var(--teal-pale);border-radius:12px;padding:1.2rem"><h4 style="color:var(--teal);font-size:0.88rem;margin-bottom:0.5rem">👨‍🌾 Human Benefits</h4><ul style="font-size:0.82rem;color:var(--text-muted);padding-left:1rem"><li>Drinking water security</li><li>Food security</li><li>Recreation & tourism</li></ul></div>
+          <div style="background:var(--earth-pale);border-radius:12px;padding:1.2rem"><h4 style="color:var(--earth);font-size:0.88rem;margin-bottom:0.5rem">💰 Economic Benefits</h4><ul style="font-size:0.82rem;color:var(--text-muted);padding-left:1rem"><li>Job creation</li><li>Increased property values</li><li>Reduced costs</li></ul></div>
+          <div style="background:#e8e0f8;border-radius:12px;padding:1.2rem"><h4 style="color:#5a3ea8;font-size:0.88rem;margin-bottom:0.5rem">🌍 Climate Resilience</h4><ul style="font-size:0.82rem;color:var(--text-muted);padding-left:1rem"><li>Climate regulation</li><li>Adaptation & resilience</li><li>Carbon sequestration</li></ul></div>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- CASE STUDY -->
 <section id="casestudy">
   <div class="section-inner">
     <div class="section-label">Learning Objective 1</div>
@@ -585,42 +472,18 @@
         </div>
         <h4 style="margin-bottom:1rem;color:var(--teal);font-weight:700">🔧 Management Plan: Applying the 3Rs</h4>
         <div class="strategies-grid">
-          <div class="strategy-card s1">
-            <h4>🛡️ Resistance Strategies</h4>
-            <p>Establish buffer strips along riparian zones. Enforce no-till farming on slopes >15°. Reintroduce native vegetation to prevent erosion and protect water quality.</p>
-          </div>
-          <div class="strategy-card s2">
-            <h4>💧 Water Conservation</h4>
-            <p>Construct check dams and rainwater harvesting cisterns. Introduce contour farming and terracing to slow runoff and increase groundwater recharge.</p>
-          </div>
-          <div class="strategy-card s3">
-            <h4>🔄 Resilience Building</h4>
-            <p>Install early-warning flood monitoring. Train barangay councils in participatory watershed mapping. Promote climate-resilient crop varieties (BRESOV-type cultivars).</p>
-          </div>
-          <div class="strategy-card s4">
-            <h4>🌱 Restoration Actions</h4>
-            <p>Reforest 800 ha of critically degraded slopes with native species. Restore three wetland areas. Remove abandoned irrigation structures blocking natural flow.</p>
-          </div>
+          <div class="strategy-card s1"><h4>🛡️ Resistance Strategies</h4><p>Establish buffer strips along riparian zones. Enforce no-till farming on slopes >15°. Reintroduce native vegetation to prevent erosion and protect water quality.</p></div>
+          <div class="strategy-card s2"><h4>💧 Water Conservation</h4><p>Construct check dams and rainwater harvesting cisterns. Introduce contour farming and terracing to slow runoff and increase groundwater recharge.</p></div>
+          <div class="strategy-card s3"><h4>🔄 Resilience Building</h4><p>Install early-warning flood monitoring. Train barangay councils in participatory watershed mapping. Promote climate-resilient crop varieties (BRESOV-type cultivars).</p></div>
+          <div class="strategy-card s4"><h4>🌱 Restoration Actions</h4><p>Reforest 800 ha of critically degraded slopes with native species. Restore three wetland areas. Remove abandoned irrigation structures blocking natural flow.</p></div>
         </div>
         <div style="background:var(--teal-pale);border-radius:12px;padding:1.5rem;margin-top:1.5rem">
           <h4 style="color:var(--teal);margin-bottom:0.8rem">📊 Expected Outcomes</h4>
           <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(160px,1fr));gap:0.8rem">
-            <div style="background:#fff;border-radius:8px;padding:0.8rem;text-align:center">
-              <div style="font-size:1.6rem;font-weight:900;color:var(--teal)">60%</div>
-              <div style="font-size:0.8rem;color:var(--text-muted)">reduction in soil erosion</div>
-            </div>
-            <div style="background:#fff;border-radius:8px;padding:0.8rem;text-align:center">
-              <div style="font-size:1.6rem;font-weight:900;color:var(--blue)">35%</div>
-              <div style="font-size:0.8rem;color:var(--text-muted)">improved dry-season water supply</div>
-            </div>
-            <div style="background:#fff;border-radius:8px;padding:0.8rem;text-align:center">
-              <div style="font-size:1.6rem;font-weight:900;color:var(--forest)">800 ha</div>
-              <div style="font-size:0.8rem;color:var(--text-muted)">forest cover restored</div>
-            </div>
-            <div style="background:#fff;border-radius:8px;padding:0.8rem;text-align:center">
-              <div style="font-size:1.6rem;font-weight:900;color:var(--earth)">2,000+</div>
-              <div style="font-size:0.8rem;color:var(--text-muted)">farm families benefiting</div>
-            </div>
+            <div style="background:#fff;border-radius:8px;padding:0.8rem;text-align:center"><div style="font-size:1.6rem;font-weight:900;color:var(--teal)">60%</div><div style="font-size:0.8rem;color:var(--text-muted)">reduction in soil erosion</div></div>
+            <div style="background:#fff;border-radius:8px;padding:0.8rem;text-align:center"><div style="font-size:1.6rem;font-weight:900;color:var(--blue)">35%</div><div style="font-size:0.8rem;color:var(--text-muted)">improved dry-season water supply</div></div>
+            <div style="background:#fff;border-radius:8px;padding:0.8rem;text-align:center"><div style="font-size:1.6rem;font-weight:900;color:var(--forest)">800 ha</div><div style="font-size:0.8rem;color:var(--text-muted)">forest cover restored</div></div>
+            <div style="background:#fff;border-radius:8px;padding:0.8rem;text-align:center"><div style="font-size:1.6rem;font-weight:900;color:var(--earth)">2,000+</div><div style="font-size:0.8rem;color:var(--text-muted)">farm families benefiting</div></div>
           </div>
         </div>
       </div>
@@ -628,7 +491,6 @@
   </div>
 </section>
 
-<!-- SDGs -->
 <section id="sdg">
   <div class="section-inner">
     <div class="section-label">Learning Objective 2</div>
@@ -638,10 +500,7 @@
       <div class="sdg-card sdg6">
         <div class="sdg-header">
           <div class="sdg-num">6</div>
-          <div class="sdg-title">
-            <h3>Clean Water and Sanitation</h3>
-            <p>Ensure availability and sustainable management of water and sanitation for all</p>
-          </div>
+          <div class="sdg-title"><h3>Clean Water and Sanitation</h3><p>Ensure availability and sustainable management of water and sanitation for all</p></div>
         </div>
         <div class="sdg-body">
           <div class="sdg-targets">
@@ -656,10 +515,7 @@
       <div class="sdg-card sdg14">
         <div class="sdg-header">
           <div class="sdg-num">14</div>
-          <div class="sdg-title">
-            <h3>Life Below Water</h3>
-            <p>Conserve and sustainably use the oceans, seas and marine resources</p>
-          </div>
+          <div class="sdg-title"><h3>Life Below Water</h3><p>Conserve and sustainably use the oceans, seas and marine resources</p></div>
         </div>
         <div class="sdg-body">
           <div class="sdg-targets">
@@ -677,7 +533,6 @@
   </div>
 </section>
 
-<!-- ACTIVITIES -->
 <section id="activities">
   <div class="section-inner">
     <div class="section-label">Learning Activities</div>
@@ -689,12 +544,10 @@
       <button class="act-tab-btn" onclick="showActivity('shortans')">✏️ Short Answer</button>
     </div>
 
-    <!-- MCQ -->
     <div id="act-mcq" class="activity-panel active">
       <div class="quiz-container">
         <h3 style="font-family:'Playfair Display',serif;margin-bottom:0.4rem">Multiple Choice Quiz</h3>
         <p style="color:var(--text-muted);font-size:0.9rem;margin-bottom:1.8rem">Choose the best answer for each question. Click an option to select, then submit when done.</p>
-        
         <div class="question-block" data-correct="b">
           <p class="question-text"><span class="q-num">1</span>Which watershed characteristic BEST represents "resistance" against flooding caused by heavy rainfall?</p>
           <div class="options">
@@ -705,7 +558,6 @@
           </div>
           <div class="feedback" id="fb1"></div>
         </div>
-
         <div class="question-block" data-correct="c">
           <p class="question-text"><span class="q-num">2</span>A farming community installs an early warning system to monitor river water levels and alert farmers before floods. This is an example of which R?</p>
           <div class="options">
@@ -716,7 +568,6 @@
           </div>
           <div class="feedback" id="fb2"></div>
         </div>
-
         <div class="question-block" data-correct="a">
           <p class="question-text"><span class="q-num">3</span>Replanting native tree species in a deforested upland area to prevent soil erosion is PRIMARILY an example of:</p>
           <div class="options">
@@ -727,7 +578,6 @@
           </div>
           <div class="feedback" id="fb3"></div>
         </div>
-
         <div class="question-block" data-correct="d">
           <p class="question-text"><span class="q-num">4</span>Agriculture is responsible for what percentage of water abstraction in the EU?</p>
           <div class="options">
@@ -738,7 +588,6 @@
           </div>
           <div class="feedback" id="fb4"></div>
         </div>
-
         <div class="question-block" data-correct="b">
           <p class="question-text"><span class="q-num">5</span>Which SDG target is MOST directly addressed when agricultural watersheds reduce pesticide runoff reaching the ocean?</p>
           <div class="options">
@@ -749,7 +598,6 @@
           </div>
           <div class="feedback" id="fb5"></div>
         </div>
-
         <div class="question-block" data-correct="c">
           <p class="question-text"><span class="q-num">6</span>What does "contour farming" primarily help achieve in watershed management?</p>
           <div class="options">
@@ -760,13 +608,11 @@
           </div>
           <div class="feedback" id="fb6"></div>
         </div>
-
         <button class="submit-quiz" onclick="submitQuiz()">Submit & See Score</button>
         <div class="quiz-score" id="quiz-score"></div>
       </div>
     </div>
 
-    <!-- DRAG & DROP -->
     <div id="act-dragdrop" class="activity-panel">
       <div class="dd-container">
         <h3 style="font-family:'Playfair Display',serif;margin-bottom:0.4rem">Classify the Management Strategies</h3>
@@ -783,18 +629,9 @@
           <div class="dd-item" draggable="true" data-category="resil" id="di9" ondragstart="dragStart(event)" ontouchstart="touchStart(event)" ontouchend="touchEnd(event)">Community watershed training</div>
         </div>
         <div class="dd-zones">
-          <div class="dd-zone zone-resist" ondragover="dragOver(event)" ondrop="drop(event,'resist')" data-zone="resist">
-            <h4>🛡️ Resistance</h4>
-            <div class="dd-placed" id="zone-resist-placed"></div>
-          </div>
-          <div class="dd-zone zone-resil" ondragover="dragOver(event)" ondrop="drop(event,'resil')" data-zone="resil">
-            <h4>🔄 Resilience</h4>
-            <div class="dd-placed" id="zone-resil-placed"></div>
-          </div>
-          <div class="dd-zone zone-restore" ondragover="dragOver(event)" ondrop="drop(event,'restore')" data-zone="restore">
-            <h4>🌱 Restoration</h4>
-            <div class="dd-placed" id="zone-restore-placed"></div>
-          </div>
+          <div class="dd-zone zone-resist" ondragover="dragOver(event)" ondrop="drop(event,'resist')" data-zone="resist"><h4>🛡️ Resistance</h4><div class="dd-placed" id="zone-resist-placed"></div></div>
+          <div class="dd-zone zone-resil" ondragover="dragOver(event)" ondrop="drop(event,'resil')" data-zone="resil"><h4>🔄 Resilience</h4><div class="dd-placed" id="zone-resil-placed"></div></div>
+          <div class="dd-zone zone-restore" ondragover="dragOver(event)" ondrop="drop(event,'restore')" data-zone="restore"><h4>🌱 Restoration</h4><div class="dd-placed" id="zone-restore-placed"></div></div>
         </div>
         <div>
           <button class="dd-btn" onclick="checkDD()">Check Answers</button>
@@ -804,101 +641,50 @@
       </div>
     </div>
 
-    <!-- SHORT ANSWER -->
     <div id="act-shortans" class="activity-panel">
       <div class="sa-container">
         <h3 style="font-family:'Playfair Display',serif;margin-bottom:0.4rem">Short Answer Reflection</h3>
         <p style="color:var(--text-muted);font-size:0.9rem;margin-bottom:1.8rem">Write your answers in your own words. Click "Show Key Points" to compare with suggested answers.</p>
-
         <div class="sa-question">
           <h4><span class="q-num">1</span>Using the case study of the degraded agricultural watershed, explain how applying the principle of Resistance could have prevented the current degradation. Give at least two specific strategies.</h4>
           <textarea id="sa1" placeholder="Type your answer here..." oninput="updateWordCount('sa1','wc1')"></textarea>
           <div class="word-count" id="wc1">0 words</div>
           <button class="sa-check" onclick="showHint('hint1')">💡 Show Key Points</button>
-          <div class="sa-hint" id="hint1">
-            <strong>Key Points to include:</strong> Resistance strategies that could have been implemented include (1) maintaining dense native vegetation cover on slopes to bind soil and reduce erosion — if original forest cover had been preserved, topsoil loss of 15 tons/ha/year could have been prevented; (2) establishing riparian buffer zones of native plants along the river to filter agricultural runoff and pollutants, which would have maintained water quality; (3) sustainable land-use planning with zoning regulations to prevent deforestation and ensure contour farming on steep slopes, reducing runoff that causes both flooding and groundwater depletion.
-          </div>
+          <div class="sa-hint" id="hint1"><strong>Key Points to include:</strong> Resistance strategies that could have been implemented include (1) maintaining dense native vegetation cover on slopes to bind soil and reduce erosion — if original forest cover had been preserved, topsoil loss of 15 tons/ha/year could have been prevented; (2) establishing riparian buffer zones of native plants along the river to filter agricultural runoff and pollutants, which would have maintained water quality; (3) sustainable land-use planning with zoning regulations to prevent deforestation and ensure contour farming on steep slopes, reducing runoff that causes both flooding and groundwater depletion.</div>
         </div>
-
         <div class="sa-question">
           <h4><span class="q-num">2</span>How does effective watershed management directly support both SDG 6 (Clean Water) and SDG 14 (Life Below Water)? Provide one specific example for each SDG.</h4>
           <textarea id="sa2" placeholder="Type your answer here..." oninput="updateWordCount('sa2','wc2')"></textarea>
           <div class="word-count" id="wc2">0 words</div>
           <button class="sa-check" onclick="showHint('hint2')">💡 Show Key Points</button>
-          <div class="sa-hint" id="hint2">
-            <strong>Key Points to include:</strong> For SDG 6: Watershed management improves water quality and availability for human use — e.g., restoring wetlands and buffer strips filters pesticides and sediments before they reach drinking water sources (SDG 6.3), directly ensuring communities have access to safe water. For SDG 14: Agricultural watersheds are the primary source of marine pollution — pesticides and fertilizers travel through river systems to the sea. Implementing integrated watershed management with reduced agrochemical use and riparian vegetation directly reduces this land-based pollution, addressing SDG 14.1 which calls for reducing marine pollution from land-based activities.
-          </div>
+          <div class="sa-hint" id="hint2"><strong>Key Points to include:</strong> For SDG 6: Watershed management improves water quality and availability for human use — e.g., restoring wetlands and buffer strips filters pesticides and sediments before they reach drinking water sources (SDG 6.3), directly ensuring communities have access to safe water. For SDG 14: Agricultural watersheds are the primary source of marine pollution — pesticides and fertilizers travel through river systems to the sea. Implementing integrated watershed management with reduced agrochemical use and riparian vegetation directly reduces this land-based pollution, addressing SDG 14.1 which calls for reducing marine pollution from land-based activities.</div>
         </div>
-
         <div class="sa-question">
           <h4><span class="q-num">3</span>As an agriculture graduate, you are asked to develop a simple watershed management plan for a community experiencing both floods during rainy season and drought during dry season. Which 3R strategy would you prioritize first and why?</h4>
           <textarea id="sa3" placeholder="Type your answer here..." oninput="updateWordCount('sa3','wc3')"></textarea>
           <div class="word-count" id="wc3">0 words</div>
           <button class="sa-check" onclick="showHint('hint3')">💡 Show Key Points</button>
-          <div class="sa-hint" id="hint3">
-            <strong>Key Points to include:</strong> A strong answer would prioritize Resilience strategies first for immediate adaptation (e.g., rainwater harvesting to address dry season drought and retention ponds/wetland restoration to buffer floods), while simultaneously beginning Resistance measures (contour farming, reforestation) for long-term stability. The key argument is that Resilience addresses both problems simultaneously — building community capacity and water retention systems that work in both seasons. Restoration is important but typically longer-term. Full credit requires explaining the rationale, connecting to community livelihood, and mentioning participation of local stakeholders.
-          </div>
+          <div class="sa-hint" id="hint3"><strong>Key Points to include:</strong> A strong answer would prioritize Resilience strategies first for immediate adaptation (e.g., rainwater harvesting to address dry season drought and retention ponds/wetland restoration to buffer floods), while simultaneously beginning Resistance measures (contour farming, reforestation) for long-term stability. The key argument is that Resilience addresses both problems simultaneously — building community capacity and water retention systems that work in both seasons. Restoration is important but typically longer-term. Full credit requires explaining the rationale, connecting to community livelihood, and mentioning participation of local stakeholders.</div>
         </div>
       </div>
     </div>
   </div>
 </section>
 
-<!-- KEY CONCEPTS -->
 <section id="concepts">
   <div class="section-inner">
     <div class="section-label">Quick Reference</div>
-    <h2 class="section-title" style="color:#ffffff !important">Key Concepts Glossary</h2>
-    <p class="section-intro" style="color:rgba(255,255,255,0.85)">Click any term to expand its definition. These are essential vocabulary for your exams and fieldwork.</p>
+    <h2 class="section-title" style="color:#fff">Key Concepts Glossary</h2>
+    <p class="section-intro">Click any term to expand its definition. These are essential vocabulary for your exams and fieldwork.</p>
     <div class="concepts-grid">
-      <div class="concept-card" onclick="toggleConcept(this)">
-        <h4>Watershed</h4>
-        <p>An area of land that drains water into a specific body of water</p>
-        <div class="concept-expand">▼ Click to expand</div>
-        <div class="concept-detail">A watershed (also called a catchment or drainage basin) includes all the land, rivers, lakes, and aquifers that contribute water to a common outlet such as a bay, river, or ocean. It is the basic unit for water resource management and policy.</div>
-      </div>
-      <div class="concept-card" onclick="toggleConcept(this)">
-        <h4>Riparian Zone</h4>
-        <p>Vegetated area adjacent to rivers and water bodies</p>
-        <div class="concept-expand">▼ Click to expand</div>
-        <div class="concept-detail">Riparian zones are the interface between land and river systems. They support unique plant communities, provide habitat for wildlife, filter pollutants, stabilize riverbanks, and regulate water temperature. Protecting riparian zones is fundamental to both Resistance and Resilience.</div>
-      </div>
-      <div class="concept-card" onclick="toggleConcept(this)">
-        <h4>Agroforestry</h4>
-        <p>Integrating trees with crops or livestock on the same land</p>
-        <div class="concept-expand">▼ Click to expand</div>
-        <div class="concept-detail">Agroforestry combines agricultural and forestry technologies to create more diverse, productive, profitable, and sustainable land-use systems. It reduces soil erosion, improves water infiltration, increases biodiversity, and provides economic benefits — a key tool in watershed resistance and restoration.</div>
-      </div>
-      <div class="concept-card" onclick="toggleConcept(this)">
-        <h4>Groundwater Recharge</h4>
-        <p>The process by which water infiltrates the soil to replenish aquifers</p>
-        <div class="concept-expand">▼ Click to expand</div>
-        <div class="concept-detail">Groundwater recharge occurs when water from rainfall or surface water percolates through the soil and rock to reach the water table. Healthy watersheds with good vegetation cover and soil structure maximize recharge, ensuring dry-season water availability for irrigation and drinking.</div>
-      </div>
-      <div class="concept-card" onclick="toggleConcept(this)">
-        <h4>Fertigation</h4>
-        <p>Applying fertilizers through irrigation water systems</p>
-        <div class="concept-expand">▼ Click to expand</div>
-        <div class="concept-detail">Fertigation is a precision agriculture technique that delivers nutrients directly to the plant root zone via drip or sprinkler irrigation. It significantly reduces fertilizer waste and groundwater contamination compared to broadcasting, supporting SDG 6 water quality targets.</div>
-      </div>
-      <div class="concept-card" onclick="toggleConcept(this)">
-        <h4>Water Use Efficiency (WUE)</h4>
-        <p>The ratio of water productively used to total water consumed</p>
-        <div class="concept-expand">▼ Click to expand</div>
-        <div class="concept-detail">Water use efficiency measures how productively water is used in agriculture. Improving WUE means getting more crop yield per unit of water used. EU Horizon projects like FATIMA, FERTINNOWA, and MASLOWATEN have developed digital and ICT tools to optimize WUE on farms.</div>
-      </div>
-      <div class="concept-card" onclick="toggleConcept(this)">
-        <h4>Nature-Based Solutions (NbS)</h4>
-        <p>Actions inspired by nature to address social and environmental challenges</p>
-        <div class="concept-expand">▼ Click to expand</div>
-        <div class="concept-detail">NbS are actions to protect, sustainably manage, and restore natural or modified ecosystems that address societal challenges effectively and adaptively. Examples include using constructed wetlands for water treatment, green infrastructure for flood control, and ecological corridors for biodiversity.</div>
-      </div>
-      <div class="concept-card" onclick="toggleConcept(this)">
-        <h4>Buffer Strip</h4>
-        <p>Native vegetation planted along waterways to filter pollutants</p>
-        <div class="concept-expand">▼ Click to expand</div>
-        <div class="concept-detail">Buffer strips (or filter strips) are areas of permanent vegetation between cropland and water bodies. They intercept surface runoff, reduce sediment transport, filter nutrients and pesticides, stabilize banks, provide wildlife habitat, and moderate water temperature — a cost-effective tool for both resistance and restoration.</div>
-      </div>
+      <div class="concept-card" onclick="toggleConcept(this)"><h4>Watershed</h4><p>An area of land that drains water into a specific body of water</p><div class="concept-expand">▼ Click to expand</div><div class="concept-detail">A watershed (also called a catchment or drainage basin) includes all the land, rivers, lakes, and aquifers that contribute water to a common outlet such as a bay, river, or ocean. It is the basic unit for water resource management and policy.</div></div>
+      <div class="concept-card" onclick="toggleConcept(this)"><h4>Riparian Zone</h4><p>Vegetated area adjacent to rivers and water bodies</p><div class="concept-expand">▼ Click to expand</div><div class="concept-detail">Riparian zones are the interface between land and river systems. They support unique plant communities, provide habitat for wildlife, filter pollutants, stabilize riverbanks, and regulate water temperature. Protecting riparian zones is fundamental to both Resistance and Resilience.</div></div>
+      <div class="concept-card" onclick="toggleConcept(this)"><h4>Agroforestry</h4><p>Integrating trees with crops or livestock on the same land</p><div class="concept-expand">▼ Click to expand</div><div class="concept-detail">Agroforestry combines agricultural and forestry technologies to create more diverse, productive, profitable, and sustainable land-use systems. It reduces soil erosion, improves water infiltration, increases biodiversity, and provides economic benefits — a key tool in watershed resistance and restoration.</div></div>
+      <div class="concept-card" onclick="toggleConcept(this)"><h4>Groundwater Recharge</h4><p>The process by which water infiltrates the soil to replenish aquifers</p><div class="concept-expand">▼ Click to expand</div><div class="concept-detail">Groundwater recharge occurs when water from rainfall or surface water percolates through the soil and rock to reach the water table. Healthy watersheds with good vegetation cover and soil structure maximize recharge, ensuring dry-season water availability for irrigation and drinking.</div></div>
+      <div class="concept-card" onclick="toggleConcept(this)"><h4>Fertigation</h4><p>Applying fertilizers through irrigation water systems</p><div class="concept-expand">▼ Click to expand</div><div class="concept-detail">Fertigation is a precision agriculture technique that delivers nutrients directly to the plant root zone via drip or sprinkler irrigation. It significantly reduces fertilizer waste and groundwater contamination compared to broadcasting, supporting SDG 6 water quality targets.</div></div>
+      <div class="concept-card" onclick="toggleConcept(this)"><h4>Water Use Efficiency (WUE)</h4><p>The ratio of water productively used to total water consumed</p><div class="concept-expand">▼ Click to expand</div><div class="concept-detail">Water use efficiency measures how productively water is used in agriculture. Improving WUE means getting more crop yield per unit of water used. EU Horizon projects like FATIMA, FERTINNOWA, and MASLOWATEN have developed digital and ICT tools to optimize WUE on farms.</div></div>
+      <div class="concept-card" onclick="toggleConcept(this)"><h4>Nature-Based Solutions (NbS)</h4><p>Actions inspired by nature to address social and environmental challenges</p><div class="concept-expand">▼ Click to expand</div><div class="concept-detail">NbS are actions to protect, sustainably manage, and restore natural or modified ecosystems that address societal challenges effectively and adaptively. Examples include using constructed wetlands for water treatment, green infrastructure for flood control, and ecological corridors for biodiversity.</div></div>
+      <div class="concept-card" onclick="toggleConcept(this)"><h4>Buffer Strip</h4><p>Native vegetation planted along waterways to filter pollutants</p><div class="concept-expand">▼ Click to expand</div><div class="concept-detail">Buffer strips (or filter strips) are areas of permanent vegetation between cropland and water bodies. They intercept surface runoff, reduce sediment transport, filter nutrients and pesticides, stabilize banks, provide wildlife habitat, and moderate water temperature — a cost-effective tool for both resistance and restoration.</div></div>
     </div>
   </div>
 </section>
@@ -910,7 +696,6 @@
 </footer>
 
 <script>
-// ─── NAV HIGHLIGHT ───
 window.addEventListener('scroll', () => {
   const sections = document.querySelectorAll('section[id]');
   const links = document.querySelectorAll('.nav-links a');
@@ -918,24 +703,18 @@ window.addEventListener('scroll', () => {
   sections.forEach(s => { if (window.scrollY >= s.offsetTop - 100) current = s.id; });
   links.forEach(l => { l.classList.toggle('active', l.getAttribute('href') === '#' + current); });
 });
-
-// ─── 3R TABS ───
 function showTab(t) {
   document.querySelectorAll('.tab-content').forEach(c => c.classList.remove('active'));
   document.querySelectorAll('.tab-btn').forEach(b => b.classList.remove('active'));
   document.getElementById('tab-' + t).classList.add('active');
   document.querySelectorAll('.tab-btn').forEach(b => { if(b.classList.contains(t)) b.classList.add('active'); });
 }
-
-// ─── ACTIVITY TABS ───
 function showActivity(t) {
   document.querySelectorAll('.activity-panel').forEach(p => p.classList.remove('active'));
   document.querySelectorAll('.act-tab-btn').forEach(b => b.classList.remove('active'));
   document.getElementById('act-' + t).classList.add('active');
   event.target.classList.add('active');
 }
-
-// ─── MCQ ───
 const userAnswers = {};
 const correctAnswers = { 1:'b', 2:'c', 3:'a', 4:'d', 5:'b', 6:'c' };
 const explanations = {
@@ -957,8 +736,7 @@ const wrongExplanations = {
 function selectOption(btn, answer, qNum) {
   userAnswers[qNum] = answer;
   const block = btn.closest('.question-block');
-  block.querySelectorAll('.option-btn').forEach(b => { b.classList.remove('correct','incorrect'); });
-  btn.classList.add('selected');
+  block.querySelectorAll('.option-btn').forEach(b => { b.classList.remove('correct','incorrect'); b.style.borderColor=''; b.style.background=''; });
   btn.style.borderColor = 'var(--teal)';
   btn.style.background = 'var(--teal-pale)';
 }
@@ -975,14 +753,8 @@ function submitQuiz() {
       if (letter === correct) b.classList.add('correct');
       else if (letter === user && user !== correct) b.classList.add('incorrect');
     });
-    if (user === correct) {
-      score++;
-      fb.className = 'feedback correct show';
-      fb.textContent = explanations[q];
-    } else {
-      fb.className = 'feedback incorrect show';
-      fb.textContent = user ? wrongExplanations[q] : '⚠️ No answer selected. The correct answer is highlighted above.';
-    }
+    if (user === correct) { score++; fb.className = 'feedback correct show'; fb.textContent = explanations[q]; }
+    else { fb.className = 'feedback incorrect show'; fb.textContent = user ? wrongExplanations[q] : '⚠️ No answer selected. The correct answer is highlighted above.'; }
   }
   const scoreEl = document.getElementById('quiz-score');
   scoreEl.style.display = 'block';
@@ -992,28 +764,19 @@ function submitQuiz() {
   scoreEl.style.background = pct >= 67 ? 'var(--forest-pale)' : pct >= 50 ? '#fff8e0' : '#ffe0e0';
   scoreEl.style.color = pct >= 67 ? 'var(--forest)' : pct >= 50 ? '#8a6800' : '#c02020';
 }
-
-// ─── DRAG & DROP ───
-let draggedItem = null;
-let touchItem = null;
+let draggedItem = null, touchItem = null;
 function dragStart(e) { draggedItem = e.target; e.target.classList.add('dragging'); }
 document.addEventListener('dragend', e => { if(e.target.classList) e.target.classList.remove('dragging'); });
 function dragOver(e) { e.preventDefault(); e.currentTarget.classList.add('over'); }
 document.querySelectorAll('.dd-zone').forEach(z => z.addEventListener('dragleave', e => e.currentTarget.classList.remove('over')));
 function drop(e, zone) {
-  e.preventDefault();
-  e.currentTarget.classList.remove('over');
+  e.preventDefault(); e.currentTarget.classList.remove('over');
   if (!draggedItem) return;
   const placed = document.getElementById('zone-' + zone + '-placed');
   const clone = draggedItem.cloneNode(true);
-  clone.removeAttribute('id');
-  clone.draggable = false;
-  clone.style.cursor = 'default';
-  placed.appendChild(clone);
-  draggedItem.remove();
-  draggedItem = null;
+  clone.removeAttribute('id'); clone.draggable = false; clone.style.cursor = 'default';
+  placed.appendChild(clone); draggedItem.remove(); draggedItem = null;
 }
-// Touch support
 function touchStart(e) { touchItem = e.target; e.target.style.opacity = '0.5'; }
 function touchEnd(e) {
   if (!touchItem) return;
@@ -1025,12 +788,9 @@ function touchEnd(e) {
     const zoneId = zone.dataset.zone;
     const placed = document.getElementById('zone-' + zoneId + '-placed');
     const clone = touchItem.cloneNode(true);
-    clone.removeAttribute('id');
-    clone.draggable = false;
-    clone.style.cursor = 'default';
+    clone.removeAttribute('id'); clone.draggable = false; clone.style.cursor = 'default';
     clone.ontouchstart = null; clone.ontouchend = null;
-    placed.appendChild(clone);
-    touchItem.remove();
+    placed.appendChild(clone); touchItem.remove();
   }
   touchItem = null;
 }
@@ -1050,15 +810,11 @@ function checkDD() {
 function resetDD() {
   const source = document.getElementById('dd-source');
   const origItems = [
-    {id:'di1', cat:'resist', text:'Contour farming'},
-    {id:'di2', cat:'restore', text:'Wetland rehabilitation'},
-    {id:'di3', cat:'resil', text:'Flood early warning'},
-    {id:'di4', cat:'resist', text:'Native vegetation planting'},
-    {id:'di5', cat:'restore', text:'Dam removal'},
-    {id:'di6', cat:'resil', text:'Rainwater harvesting'},
-    {id:'di7', cat:'resist', text:'Riparian buffer zones'},
-    {id:'di8', cat:'restore', text:'Reforestation'},
-    {id:'di9', cat:'resil', text:'Community watershed training'}
+    {id:'di1',cat:'resist',text:'Contour farming'},{id:'di2',cat:'restore',text:'Wetland rehabilitation'},
+    {id:'di3',cat:'resil',text:'Flood early warning'},{id:'di4',cat:'resist',text:'Native vegetation planting'},
+    {id:'di5',cat:'restore',text:'Dam removal'},{id:'di6',cat:'resil',text:'Rainwater harvesting'},
+    {id:'di7',cat:'resist',text:'Riparian buffer zones'},{id:'di8',cat:'restore',text:'Reforestation'},
+    {id:'di9',cat:'resil',text:'Community watershed training'}
   ];
   source.innerHTML = '';
   origItems.forEach(item => {
@@ -1069,19 +825,14 @@ function resetDD() {
     source.appendChild(el);
   });
   ['resist','resil','restore'].forEach(z => document.getElementById('zone-'+z+'-placed').innerHTML = '');
-  const res = document.getElementById('dd-result');
-  res.className = 'dd-result'; res.textContent = '';
+  const res = document.getElementById('dd-result'); res.className = 'dd-result'; res.textContent = '';
 }
-
-// ─── SHORT ANSWER ───
 function updateWordCount(id, wcId) {
   const text = document.getElementById(id).value.trim();
   const count = text ? text.split(/\s+/).length : 0;
   document.getElementById(wcId).textContent = count + ' words';
 }
 function showHint(id) { document.getElementById(id).classList.toggle('show'); }
-
-// ─── CONCEPTS ───
 function toggleConcept(card) {
   const detail = card.querySelector('.concept-detail');
   const arrow = card.querySelector('.concept-expand');
